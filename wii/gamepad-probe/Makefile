@@ -1,4 +1,4 @@
-include $(DEVKITPPC)/wii_rules
+include $(DEVKITPRO)/libogc2/wii_rules
 CXXFLAGS := $(MACHDEP) -std=c++17 -O2 -Wall -Wextra -I$(LIBOGC_INC)
 LDFLAGS := $(MACHDEP) -L$(LIBOGC_LIB)
 .PHONY: all

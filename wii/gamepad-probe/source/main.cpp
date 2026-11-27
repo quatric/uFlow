@@ -16,7 +16,7 @@ static void Log(const char *format, ...) {
     va_start(args, format); vprintf(format, args); va_end(args);
     if (logFile) { va_start(args, format); vfprintf(logFile, format, args); va_end(args); fflush(logFile); }
 }
-static void ResetPressed(u32, void *) { finish = true; }
+static void ResetPressed(void) { finish = true; }
 static uint32_t Word(uintptr_t address) {
     DCInvalidateRange(reinterpret_cast<void *>(address & ~uintptr_t(31)), 32);
     return *reinterpret_cast<volatile uint32_t *>(address);
