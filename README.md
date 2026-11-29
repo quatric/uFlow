@@ -188,3 +188,11 @@ Library settings offer **Add new games** to keep existing/offline entries, and
 complete scans can take a long time. The Media tab's **Refresh media** updates
 artwork/video/metadata for existing games only. Saving a source preserves the
 catalog; no game files or saves are deleted by either scan mode.
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
